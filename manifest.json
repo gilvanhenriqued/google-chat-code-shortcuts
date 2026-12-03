@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Google Chat Code Shortcuts",
+  "version": "1.3.0",
+  "description": "Alt+M para código em linha e Alt+N para bloco de código no Google Chat.",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://chat.google.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle",
+      "all_frames": true
+    }
+  ]
+}
